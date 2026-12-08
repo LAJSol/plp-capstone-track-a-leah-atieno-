@@ -1,0 +1,13 @@
+product_id,product_name,category,cost_price,list_price
+P001,Phone,Mobile,11700.0,15000
+P002,Laptop,Computing,42250.0,65000
+P003,Headphones,Audio,1700.0,2500
+P004,Tablet,Computing,20440.0,28000
+P005,Charger,Mobile,840.0,1200
+P006,Smart TV,Home,25080.0,38000
+P007,Power Bank,Mobile,1650.0,2200
+P008,Bluetooth Speaker,Audio,3380.0,4500
+P009,Smartwatch,Wearables,7980.0,9500
+P010,Phone Case,Mobile,440.0,600
+P011,Router,Home,4340.0,5500
+P012,Keyboard,Computing,1420.0,1800
