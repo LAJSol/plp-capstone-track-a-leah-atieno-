@@ -13,6 +13,9 @@ growth, mix, customer value, customers at risk, and whether online orders differ
 
 ## Key findings
 
+<img width="1362" height="900" alt="Screenshot 2026-12-13 234157" src="https://github.com/user-attachments/assets/efd30523-0e54-4545-9ab8-f5cb623bcb11" />
+
+
 - **Revenue grew 54%** (KES 99.0M to KES 152.1M, January to June 2026 against 2025), with a strong November-December peak (27% of 2025 sales).
 - **All of the growth came from customers who joined in 2025 or later.** Customers who joined earlier spent about 10% less.
 - **Revenue is concentrated:** the top quarter of customers produces 67% of revenue; Champions and Loyal customers (RFM segments) are 37% of customers and 75% of revenue.
